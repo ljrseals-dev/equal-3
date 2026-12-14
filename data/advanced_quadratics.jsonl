@@ -1,0 +1,10 @@
+{"id":"aq-001","split":"train","equation":"x**2 - 5*x + 6 = 0","expected_roots":["2","3"],"provenance":"generated fixture","license":"original","notes":"factorable quadratic, preserving path"}
+{"id":"aq-002","split":"train","equation":"2*x**2 + 3*x - 2 = 0","expected_roots":["-2","1/2"],"provenance":"generated fixture","license":"original","notes":"factorable after scaling"}
+{"id":"aq-003","split":"evaluation","equation":"x**2 - 2 = 0","expected_roots":["-sqrt(2)","sqrt(2)"],"provenance":"generated fixture","license":"original","notes":"irrational roots"}
+{"id":"aq-004","split":"evaluation","equation":"x**2 + 1 = 0","expected_roots":["-I","I"],"provenance":"generated fixture","license":"original","notes":"complex roots"}
+{"id":"aq-005","split":"evaluation","equation":"(x - 1)**2 = 0","expected_roots":["1"],"provenance":"generated fixture","license":"original","notes":"repeated root"}
+{"id":"aq-006","split":"evaluation","equation":"x = (x - 2)**2","expected_roots":["1","4"],"extraneous":[],"provenance":"generated fixture","license":"original","notes":"squaring form; both roots valid for this arrangement"}
+{"id":"aq-007","split":"evaluation","equation":"sqrt(x) = x - 2","expected_roots":["4"],"extraneous":["1"],"provenance":"generated fixture","license":"original","notes":"classic extraneous root after squaring"}
+{"id":"aq-008","split":"train","equation":"3*x - 7 = 5","expected_roots":["4"],"provenance":"generated fixture","license":"original","notes":"linear preserving"}
+{"id":"aq-009","split":"train","equation":"x**2 - 4*x + 4 = 0","expected_roots":["2"],"provenance":"generated fixture","license":"original","notes":"perfect square"}
+{"id":"aq-010","split":"evaluation","equation":"x**2 + x - 6 = 0","expected_roots":["-3","2"],"provenance":"generated fixture","license":"original","notes":"standard factorable"}

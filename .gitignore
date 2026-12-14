@@ -1,0 +1,12 @@
+.atel/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+.env
+*.sqlite
+.DS_Store
